@@ -1,0 +1,59 @@
+
+<div class="designer-container">
+  <header class="designer-header">
+    <div>
+      <h1>Data Definition</h1>
+      <p>Define the fields for your mock data.</p>
+    </div>
+  </header>
+
+  <section class="fields-section">
+    <div class="section-header">
+      <h2>Fields</h2>
+
+      <div class="section-actions">
+        <span class="field-count">
+          {{ fields().length }} fields
+        </span>
+
+        <button class="add-field-button" (click)="addField()">
+          + Add Field
+        </button>
+      </div>
+    </div>
+
+    <div class="table-container">
+      <table>
+        <thead>
+          <tr>
+            <th>Field name</th>
+            <th>Data type</th>
+            <th>Provider</th>
+            <th>Unique</th>
+            <th>Nullable</th>
+            <th></th>
+          </tr>
+        </thead>
+
+        <tbody>
+          @for (field of fields(); track $index) {
+            <tr>
+              <td>{{ field.name }}</td>
+              <td>{{ field.dataType }}</td>
+              <td>{{ field.provider || 'Not configured' }}</td>
+              <td>{{ field.unique ? 'Yes' : 'No' }}</td>
+              <td>{{ field.nullable ? 'Yes' : 'No' }}</td>
+              <td></td>
+            </tr>
+          } @empty {
+            <tr>
+              <td colspan="6" class="empty-state">
+                No fields defined yet.
+              </td>
+            </tr>
+          }
+        </tbody>
+      </table>
+    </div>
+  </section>
+</div>

@@ -1,0 +1,87 @@
+
+<div class="app-container">
+  <header class="top-bar">
+    <div class="logo">
+      <span class="logo-icon">M</span>
+      <span>Mockify</span>
+    </div>
+
+    <div class="backend-status">
+      <span
+        class="status-dot"
+        [class.status-up]="backendStatus() === 'up'"
+        [class.status-down]="backendStatus() === 'down'"
+      ></span>
+
+      <span>
+        {{
+          backendStatus() === 'checking'
+            ? 'Checking...'
+            : backendStatus() === 'up'
+              ? 'Online'
+              : 'Offline'
+        }}
+      </span>
+    </div>
+  </header>
+
+  <main class="main-content">
+    <section class="welcome-section">
+      <span class="eyebrow">DATA GENERATION</span>
+
+      <h1>What would you like to generate?</h1>
+
+      <p>Choose how you want to generate and receive your mock data.</p>
+
+      <div class="options-container">
+
+        <!-- File Generation Card -->
+        <div class="option-card">
+          <div class="option-icon file-icon">
+            <span>↓</span>
+          </div>
+
+          <h2>File Generation</h2>
+
+          <p>
+            Create realistic mock datasets and export them into files
+            for development, testing, or demonstrations.
+          </p>
+
+          <div class="format-list">
+            <span>JSON</span>
+            <span>CSV</span>
+            <span>SQL</span>
+            <span>Parquet</span>
+          </div>
+
+          <button class="file-button">Get started</button>
+        </div>
+
+        <!-- Database Generation Card -->
+        <div class="option-card">
+          <div class="option-icon database-icon">
+            <span>▤</span>
+          </div>
+
+          <h2>Database Generation</h2>
+
+          <p>
+            Populate your databases with realistic test data,
+            whether you're working with existing tables or creating a new schema.
+          </p>
+
+          <div class="format-list">
+            <span>PostgreSQL</span>
+            <span>MySQL</span>
+            <span>Oracle</span>
+            <span>Snowflake</span>
+          </div>
+
+          <button class="database-button">Get started</button>
+        </div>
+
+      </div>
+    </section>
+  </main>
+</div>

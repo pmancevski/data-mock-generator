@@ -15,6 +15,7 @@
   height: 70px;
   display: flex;
   align-items: center;
+  justify-content: space-between;
   padding: 0 40px;
   border-bottom: 1px solid #1e293b;
 }
@@ -35,6 +36,31 @@
   background: #6366f1;
   border-radius: 9px;
   font-weight: 700;
+}
+
+.backend-status {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 13px;
+  color: #a1a1aa;
+}
+
+.status-dot {
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  background-color: #a1a1aa;
+}
+
+.status-up {
+  background-color: #22c55e;
+  box-shadow: 0 0 8px #22c55e80;
+}
+
+.status-down {
+  background-color: #ef4444;
+  box-shadow: 0 0 8px #ef444480;
 }
 
 .main-content {
