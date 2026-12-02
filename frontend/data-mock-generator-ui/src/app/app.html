@@ -1,22 +1,61 @@
-
 <div class="app-container">
   <header class="top-bar">
     <div class="logo">
-      <span class="logo-icon">D</span>
-      <span>Data Mock Generator</span>
+      <span class="logo-icon">M</span>
+      <span>Mockify</span>
     </div>
   </header>
 
   <main class="main-content">
-    <div class="welcome-card">
-      <span class="eyebrow">WELCOME</span>
-      <h1>Hello, world! 👋</h1>
-      <p>Your mock data generation workspace.</p>
+    <section class="welcome-section">
+      <span class="eyebrow">DATA GENERATION</span>
 
-      <div class="status">
-        <span class="status-dot"></span>
-        Ready to build something?
+      <h1>What would you like to generate?</h1>
+      <p>Choose how you want to generate and receive your mock data.</p>
+
+      <div class="options-container">
+        <div class="option-card">
+          <div class="option-icon file-icon">
+            <span>↓</span>
+          </div>
+
+          <h2>Generate files</h2>
+          <p>
+            Generate small or medium datasets and download them
+            in your preferred format.
+          </p>
+
+          <div class="format-list">
+            <span>JSON</span>
+            <span>CSV</span>
+            <span>SQL</span>
+            <span>Parquet</span>
+          </div>
+
+          <button class="file-button">Generate files</button>
+        </div>
+
+        <div class="option-card">
+          <div class="option-icon database-icon">
+            <span>▤</span>
+          </div>
+
+          <h2>Connect database</h2>
+          <p>
+            Connect to a database and generate large datasets
+            directly into your tables.
+          </p>
+
+          <div class="format-list">
+            <span>PostgreSQL</span>
+            <span>MySQL</span>
+            <span>Snowflake</span>
+            <span>Oracle</span>
+          </div>
+
+          <button class="database-button">Connect database</button>
+        </div>
       </div>
-    </div>
+    </section>
   </main>
 </div>
